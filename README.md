@@ -1,0 +1,1 @@
+# Solidity-Yield-Farmer\n\n## Overview\nEnterprise-grade yield farmer implementation in Solidity.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/Solidity-Yield-Farmer.git\ncd Solidity-Yield-Farmer\n# Build instructions depend on the language\n```\n
